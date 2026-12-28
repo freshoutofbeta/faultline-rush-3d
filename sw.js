@@ -1,6 +1,6 @@
 // Offline-first service worker for Faultline Rush 3D.
 // Cache-first with network fallback. Bump VERSION whenever any shell file changes.
-const VERSION = 'fr3d-v2-stages-1';
+const VERSION = 'fr3d-v2-stages-3';
 const SHELL = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',

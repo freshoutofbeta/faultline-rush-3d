@@ -156,8 +156,8 @@ function stageCards() {
   const box = $('#stages'); if (!box) return;
   if (!box.children.length) for (const st of STAGES) {
     const b = document.createElement('button'); b.className = 'stg'; b.dataset.stage = st.id; b.style.setProperty('--sc', st.look.ui);
-    b.innerHTML = '<b></b><span class="nm"></span><span class="tg"></span><span class="bt"></span>';
-    b.querySelector('b').textContent = st.n; b.querySelector('.nm').textContent = st.name; b.querySelector('.tg').textContent = st.tag;
+    b.innerHTML = '<b></b><span class="nm"></span><span class="stg-tag"></span><span class="bt"></span>';
+    b.querySelector('b').textContent = st.n; b.querySelector('.nm').textContent = st.name; b.querySelector('.stg-tag').textContent = st.tag;
     b.addEventListener('click', () => { audio.unlock(); selectStage(st.id); });
     box.append(b);
   }
